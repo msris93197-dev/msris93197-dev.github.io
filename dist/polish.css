@@ -296,3 +296,41 @@ footer.wrap.footer {
 .p-body :is(h3,h4) { font-weight:600; letter-spacing:-.035em; }
 .p-body :is(h3,h4) span { color:var(--muted); letter-spacing:-.01em; }
 .pass-stage { transform:translate3d(0,0,0); }
+
+/* Responsive captures stay edge-to-edge; captions reserve their own space. */
+.p-ill.project-capture { padding:0; background:var(--surface); aspect-ratio:auto; }
+.project-capture>a { height:auto; aspect-ratio:16 / 9; }
+.project-capture figcaption { position:static; min-height:32px; font-size:12px; line-height:1.5; padding:7px 12px; }
+.project-capture .p-badge { font-size:11px; }
+.p-body .eyebrow { line-height:1.7; overflow-wrap:anywhere; }
+.p-body>p:not(.eyebrow) { font-size:14px; }
+.p-links .btn { min-height:44px; font-size:12px; }
+.project-demo-login summary { font-size:14px; }
+.building-row { align-items:flex-start; }
+.building-row>div { min-width:0; }
+.building-project-title { flex-wrap:wrap; }
+.building-row .tags { margin-top:16px; }
+.building-row>a { padding-top:7px; }
+.build-status { font-size:11px; }
+/* Reserve clearance for the fixed header on direct section links. */
+.project-subsection { scroll-margin-top:20px; }
+@media(max-width:700px) {
+  html { scroll-padding-top:88px; }
+  .p-body { padding:22px 20px; }
+  .p-body>p:not(.eyebrow),.building-section .building-row p { font-size:15px; line-height:1.8; }
+  .p-body .eyebrow { font-size:11px; }
+  .p-body .tags { margin-top:18px; margin-bottom:18px; }
+  .tags span { font-size:12px; }
+  .p-links { padding-top:8px; }
+  .p-note { font-size:12px!important; }
+  .building-section .build-status { font-size:11px; }
+  .project-footer-links { flex-wrap:wrap; gap:16px; }
+  .case-context { flex-wrap:wrap; gap:8px; }
+}
+@media(max-width:360px) {
+  .nav-inner { gap:8px; }
+  .nav .btn { padding-inline:10px; }
+  .hero h1 { font-size:clamp(42px,12vw,52px); }
+  .hero .actions { flex-wrap:wrap; }
+  .contact-actions { flex-wrap:wrap; }
+}
