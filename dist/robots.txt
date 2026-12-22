@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://msris93197-dev.github.io/sitemap.xml
